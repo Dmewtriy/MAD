@@ -235,6 +235,13 @@ def fit_clope_multistart(encoded_data, repulsion, seed=RANDOM_SEED):
     return labels, details
 
 
+def print_clope_clusters(details):
+    table = pd.DataFrame(details["clusters"])[["cluster", "n", "S", "W"]]
+    table = table.rename(columns={"cluster": "Кластер", "n": "N"})
+    print(f"\nИтоговые кластеры CLOPE (r = {details['r']}, seed = {details['seed']}):")
+    print(table.to_string(index=False), flush=True)
+
+
 # ---------------------------------------------------------------------------
 # 3.2. K-modes: модальные центры и стоимость разбиения
 # ---------------------------------------------------------------------------
@@ -717,6 +724,7 @@ def main():
 
     print(metrics.to_string(index=False), flush=True)
     print("Cross-method ARI:", comparison_ari, flush=True)
+    print_clope_clusters(selected_models["CLOPE"])
 
 
 if __name__ == "__main__":

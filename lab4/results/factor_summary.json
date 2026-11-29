@@ -1,0 +1,47 @@
+{
+  "method": "PCA of correlation matrix",
+  "n": 3810,
+  "p": 7,
+  "features": [
+    "Area",
+    "Perimeter",
+    "Major_Axis_Length",
+    "Minor_Axis_Length",
+    "Eccentricity",
+    "Convex_Area",
+    "Extent"
+  ],
+  "standardization_ddof": 1,
+  "kaiser_components": 2,
+  "scree_components": 3,
+  "selected_components": 3,
+  "selection_reason": "scree elbow after PC3; two components poorly represent Extent",
+  "selected_explained_percent": 99.70776188479772,
+  "variance_after_rotation_percent": 99.70776188479769,
+  "rotation": {
+    "method": "Varimax",
+    "kaiser_normalization": true,
+    "n_starts": 10,
+    "seed": 42,
+    "max_iter": 1000,
+    "tolerance": 1e-10,
+    "best_start": 2,
+    "iterations": 25,
+    "objective_before": 0.2737098666423854,
+    "objective_after": 0.3653585340666196,
+    "all_starts_converged": true
+  },
+  "KMO": 0.6682677785477484,
+  "reconstruction_MSE": 0.002921614122849237,
+  "rotation_orthogonality_max_error": 8.881784197001252e-16,
+  "communality_preservation_max_error": 9.992007221626409e-16,
+  "labels_used": false,
+  "versions": {
+    "numpy": "2.5.4",
+    "pandas": "3.1.1",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.9.1",
+    "matplotlib": "3.11.2",
+    "python-docx": "1.2.0"
+  }
+}

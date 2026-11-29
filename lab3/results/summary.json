@@ -12,7 +12,7 @@
       "parameter": 1.1,
       "r": 1.1,
       "seed": 43,
-      "fit_seconds": 2.1119262359998174,
+      "fit_seconds": 2.123092333000045,
       "iterations": 1,
       "objective": 6038.596504266887,
       "clusters": [
@@ -57,7 +57,7 @@
       "seed": 42,
       "n_init": 3,
       "init": "Huang",
-      "fit_seconds": 9.049789826000051,
+      "fit_seconds": 9.107922040999938,
       "iterations": 3,
       "objective": 278446.0,
       "modes_encoded": {

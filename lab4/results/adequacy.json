@@ -1,0 +1,17 @@
+{
+  "n": 3810,
+  "p": 7,
+  "KMO": 0.6682677785477484,
+  "minimum_MSA": 0.3868686920060713,
+  "det_R": 4.004671849603476e-10,
+  "log_det_R": -21.63838928795716,
+  "condition_number_R": 10610.846976373521,
+  "minimum_eigenvalue_R": 0.00043153758299288786,
+  "bartlett_chi2": 82352.1032317503,
+  "bartlett_df": 21,
+  "bartlett_p_float": 0.0,
+  "bartlett_p_text": "< 1e-300",
+  "bartlett_alpha": 0.05,
+  "bartlett_critical_005": 32.670573340917315,
+  "bartlett_reject_identity": true
+}
