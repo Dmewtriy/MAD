@@ -1,0 +1,8 @@
+Feature,Retained_candidate
+Area,True
+Perimeter,False
+Major_Axis_Length,True
+Minor_Axis_Length,True
+Eccentricity,True
+Convex_Area,False
+Extent,True

@@ -1,0 +1,22 @@
+{
+  "stage": "complete",
+  "features": [
+    "Area",
+    "Major_Axis_Length",
+    "Minor_Axis_Length",
+    "Eccentricity",
+    "Extent"
+  ],
+  "n": 3810,
+  "selection": {
+    "GMM": 2,
+    "Ward": 2
+  },
+  "criterion": "maximum exact silhouette for k=2..8; no labels used",
+  "method_agreement_ARI": 0.3920342780648927,
+  "method_agreement_matched": 3098,
+  "method_disagreements": 712,
+  "pca_visualization_explained_first2": 0.8180541520975196,
+  "gmm_uncertain_probability_below_08": 125,
+  "all_gmm_searches_converged": true
+}

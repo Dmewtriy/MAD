@@ -1,0 +1,27 @@
+{
+  "stage": "data_preparation",
+  "dataset_url": "https://archive.ics.uci.edu/dataset/545/rice+cammeo+and+osmancik",
+  "dataset_sha256": "1af97883100c89de2ea2972f7a28d428f4f1c14711a61defc0b0569e9eb65665",
+  "n": 3810,
+  "n_features": 7,
+  "missing": 0,
+  "duplicate_features": 0,
+  "outliers_iqr_any": 85,
+  "physical_violations": 0,
+  "candidate_features": [
+    "Area",
+    "Major_Axis_Length",
+    "Minor_Axis_Length",
+    "Eccentricity",
+    "Extent"
+  ],
+  "removed_candidate": [
+    "Convex_Area",
+    "Perimeter"
+  ],
+  "eccentricity_formula_max_error": 5.520946688708506e-08,
+  "ellipse_area_relative_error_median": 0.012664335514057119,
+  "ellipse_area_relative_error_q95": 0.022319865364095397,
+  "pca_first3_explained": 0.997077618847977,
+  "clustering_performed_by_this_script": false
+}
