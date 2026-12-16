@@ -1,0 +1,17 @@
+{
+  "rows": 3810,
+  "analysis_sections": 9,
+  "applicable_analyses": 8,
+  "report_images": 10,
+  "time_series_applicable": false,
+  "anova_area": {
+    "F": 4510.771761353356,
+    "p": 0.0,
+    "eta2": 0.5571124824347081
+  },
+  "association_rules": 40,
+  "classification": {
+    "SVM": 0.9238845144356955,
+    "Дерево": 0.9173228346456693
+  }
+}

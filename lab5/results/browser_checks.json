@@ -1,0 +1,21 @@
+{
+  "loaded_rows": 3810,
+  "analysis_tabs": 9,
+  "last_page": true,
+  "empty_selection": true,
+  "class_filter": true,
+  "outlier_filter": true,
+  "csv_download": true,
+  "anova_feature_switch": true,
+  "qq_by_class": true,
+  "clustering_silhouette_switch": true,
+  "classification_models": [
+    "SVM",
+    "Дерево"
+  ],
+  "association_threshold": true,
+  "overview_figures": 8,
+  "time_series_applicable": false,
+  "mobile_width": 390,
+  "javascript_errors": []
+}
